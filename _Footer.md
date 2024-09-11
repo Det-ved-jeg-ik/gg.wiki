@@ -1,1 +1,1 @@
-https://github.com/Det-ved-jeg-ik/gg.wiki.git
+https://github.com/Det-ved-jeg-ik/gg/wiki/roller
